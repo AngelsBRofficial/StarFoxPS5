@@ -50,7 +50,7 @@
 |---|---|
 | Notificação "game.nup não encontrado" | O `.nup` não está em nenhum lugar da tabela acima, ou o disco não está conectado. |
 | O jogo fecha logo depois de abrir | Confira se o `.nup` é da atualização 2.0.0 e se é o mesmo usado no Builder. |
-| Builder parou com erro | Veja `starfox-ps5-build.log` na pasta do Builder; confirme espaço livre e caminho sem acentos. |
+| Builder parou com erro | Veja `starfox-ps5-build.log` na pasta de saída (ao lado da `PPSA99201`); confirme espaço livre e caminho sem acentos. |
 | Quero refazer a preparação dos shaders | Apague `pipelines.cache`, `pipelines.ok`, `pipelines_fundo.ok` e a pasta `radv-shader-cache` em `/data/homebrew/PPSA99201/`. |
 
 Para pedir ajuda, abra uma **Issue** no GitHub e anexe o `/data/homebrew/PPSA99201/starfox.log`
