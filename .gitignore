@@ -1,0 +1,45 @@
+# StarFox PS5 — só código e arte própria vão para o GitHub.
+# NADA que venha do jogo (cópia .nup, código recompilado, shaders, pasta PPSA99201 gerada) pode entrar.
+
+# Tudo na raiz fica de fora, exceto o que está liberado abaixo
+/*
+!/.gitignore
+!/README.md
+!/CREDITOS.md
+!/TUTORIAL.md
+!/LICENSE
+!/builder/
+!/recomp/
+!/ps5_port/
+!/docs/
+!/tools/
+!/arte_original/
+
+# Gerado a partir do jogo (nunca publicar)
+/recomp/build/
+/recomp/out/
+/ps5_port/reports/
+/ps5_port/input-sha256.txt
+*.nup
+*.nso
+*.nca
+*.xci
+*.nsp
+*.spv
+*.fself
+*.elf
+eboot.bin
+pipelines.cache
+shader_cache/
+PPSA99201/
+
+# Compilação e lixo
+__pycache__/
+*.pyc
+*.o
+*.obj
+*.a
+*.log
+*.bak*
+*.tmp
+/ps5_port/references/
